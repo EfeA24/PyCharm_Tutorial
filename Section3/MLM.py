@@ -7,7 +7,6 @@ from pprint import pprint
 from transformers import pipeline
 import os
 
-os.environ["HF_TOKEN"] = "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"
 
 url = "https://lazyprogrammer.me/course_files/nlp/bbc_text_cls.csv"
 output_path = "../text_dataset/bbc_text_cls.csv"

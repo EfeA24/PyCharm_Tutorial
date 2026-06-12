@@ -12,7 +12,6 @@ import transformers
 from torch import nn
 from transformers import pipeline
 
-token = os.environ["HF_TOKEN"] = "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"
 rand = random.seed(42)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 batch_size = 16
