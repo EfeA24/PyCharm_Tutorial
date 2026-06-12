@@ -7,7 +7,6 @@ import pandas as pd
 import requests
 import seaborn as sns
 import torch
-import torch.nn.functional as F
 import transformers
 from torch import nn
 from transformers import pipeline
